@@ -12,9 +12,6 @@
   I like building useful software, learning new tools, and making things work.
 </p>
 
-status: ready to work
-focus : code, automation, clean systems
-input : waiting for the next idea
 <p align="center">
   <img src="https://img.shields.io/badge/code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" />
   <img src="https://img.shields.io/badge/building-22c55e?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Building" />
